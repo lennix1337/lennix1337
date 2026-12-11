@@ -11,6 +11,8 @@ const FLIGHTS = [
   ['SUBA', 'pi-subagents', 'AGENT CREW'],
   ['GOAL', 'pi-goal-x', 'GOAL PLANNER'],
   ['VALT', 'pi-vault', 'SECRET VAULT'],
+  ['AXSH', 'axish', 'AGENT SHELL'],
+  ['DESK', 'pi-agent-desktop', 'COMPUTER USE'],
 ];
 const DAY = 86_400_000;
 const TZ = 'America/Sao_Paulo';
